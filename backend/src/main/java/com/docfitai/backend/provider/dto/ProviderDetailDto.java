@@ -1,5 +1,6 @@
 package com.docfitai.backend.provider.dto;
 
+import java.time.Instant;
 import java.util.List;
 
 public record ProviderDetailDto(
@@ -15,5 +16,6 @@ public record ProviderDetailDto(
         String stateCode,
         String postalCode,
         Double distanceMiles,
-        List<ProviderTaxonomyDto> taxonomies) {
+        List<ProviderTaxonomyDto> taxonomies,
+        Instant importedAt) {
 }
